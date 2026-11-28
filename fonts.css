@@ -1,0 +1,7 @@
+/* Preview stand-in for Circular Std: DM Sans (free, Google Fonts). */
+@font-face{font-family:fontLight;src:url(https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:fontBook;src:url(https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:fontMedium;src:url(https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:fontBold;src:url(https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:fontBlack;src:url(https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2) format('woff2');font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:fontBookItalic;src:url(https://fonts.gstatic.com/s/dmsans/v17/rP2Wp2ywxg089UriCZaSExdy3sGt9zz86GPwyKy58UfivUw.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
